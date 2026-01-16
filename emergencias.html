@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Centro de Comando</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header style="background-color: #d32f2f; border-bottom: 4px solid white;">
+        <div class="logo-text">🚨 CENTRAL DE EMERGENCIAS 105</div>
+        <div>PRIORIDAD MÁXIMA</div>
+    </header>
+
+    <nav>
+        <a href="index.html">VOLVER AL INICIO</a>
+    </nav>
+
+    <div class="container" style="text-align: center;">
+        <h1 style="color: #d32f2f; font-size: 3em;">ESTADO DE ALERTA</h1>
+        <p style="font-size: 1.5em;">Utilice estos controles solo en situaciones de riesgo inminente.</p>
+
+        <div style="margin-top: 50px;">
+            <button style="background: red; color: white; font-size: 24px; padding: 20px 40px; border: none; border-radius: 10px; margin: 10px; cursor: pointer; box-shadow: 0 5px 15px rgba(255,0,0,0.4);">
+                📞 LLAMAR 105
+            </button>
+            <button style="background: #333; color: white; font-size: 24px; padding: 20px 40px; border: none; border-radius: 10px; margin: 10px; cursor: pointer;">
+                🚒 BOMBEROS 116
+            </button>
+        </div>
+
+        <div class="alert-box" style="margin-top: 40px; text-align: left;">
+            <h3>📝 Reporte Rápido de Incidencia</h3>
+            <form>
+                <label>Ubicación:</label><input type="text" style="width: 100%; padding: 10px; margin-bottom: 10px;">
+                <label>Descripción:</label><textarea style="width: 100%; height: 100px; padding: 10px;"></textarea>
+                <br>
+                <button type="button" style="background: green; color: white; padding: 10px 20px; border: none; cursor: pointer;">ENVIAR A CENTRAL</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
